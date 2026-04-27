@@ -1,0 +1,2 @@
+# Smart-Tourist-Safety-Monitoring-Incident-Response-System-using-AI-Geo-fencing-and-Blockchain
+In this project, I developed a system to improve tourist safety in unfamiliar places using AI for risk detection, Geo-fencing for zone monitoring, and Blockchain for secure incident records. The system can send instant emergency alerts and support faster response, with the goal of making travel safer and more reliable for tourists.
